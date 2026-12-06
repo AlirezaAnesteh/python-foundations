@@ -11,4 +11,8 @@ print("Environment is working successfully!")
 def summ(a ,b):
     sum=a + b
     return sum
-summ (5 ,3)
+
+
+
+if __name__ == "__main__":
+    summ(5,3)
