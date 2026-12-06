@@ -20,9 +20,15 @@ The main objective is to build practical programming skills through implementati
 
 ## Current Project Status
 
-The repository is currently in its initial development stage.
+Project Status: Under Development
 
-The current application provides basic information about the Python runtime environment.
+The repository is actively evolving through structured development tasks.
+
+Current development activities include:
+
+- Python environment setup
+- Git workflow practice
+- Project documentation
 
 ## Project Structure
 
