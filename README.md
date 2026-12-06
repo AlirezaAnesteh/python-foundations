@@ -23,6 +23,15 @@ The main objective is to build practical programming skills through implementati
 Project Status: Stable
 
 The initial project structure and development environment have been established.
+Project Status: Under Development
+
+The repository is actively evolving through structured development tasks.
+
+Current development activities include:
+
+- Python environment setup
+- Git workflow practice
+- Project documentation
 
 ## Project Structure
 
