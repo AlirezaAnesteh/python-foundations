@@ -20,9 +20,9 @@ The main objective is to build practical programming skills through implementati
 
 ## Current Project Status
 
-The repository is currently in its initial development stage.
+Project Status: Stable
 
-The current application provides basic information about the Python runtime environment.
+The initial project structure and development environment have been established.
 
 ## Project Structure
 
