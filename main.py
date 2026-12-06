@@ -1,18 +1,29 @@
+
 import sys
 import platform
 
-print("Python Environment Check")
-print("------------------------")
-print("Python Version:", sys.version)
-print("Platform Version:", platform.python_version())
-print("Environment is working successfully!")
+
+def display_environment_info():
+    """Display information about the current Python environment."""
+
+    print("=" * 40)
+    print("PYTHON ENVIRONMENT INFORMATION")
+    print("=" * 40)
+
+    print(f"Python Version: {platform.python_version()}")
+    print(f"Python Implementation: {sys.implementation.name}")
+    print(f"Operating System: {platform.system()}")
+    print(f"Machine Architecture: {platform.machine()}")
+
+    print("=" * 40)
 
 
-def summ(a ,b):
-    sum=a + b
-    return sum
+def main():
+    """Run the main application."""
 
+    print("Welcome to Python Foundations!")
+    display_environment_info()
 
 
 if __name__ == "__main__":
-    summ(5,3)
+    main()
